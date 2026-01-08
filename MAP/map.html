@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olinsterg College Map</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: radial-gradient(circle at center, #081b29, #000000);
+        text-align: center;
+        padding: 20px;
+        color: #00eaff;
+    }
+
+    h2 {
+        color: #00eaff;
+        text-shadow: 0 0 10px #00eaff;
+        margin-bottom: 20px;
+        font-size: 28px;
+    }
+
+    svg {
+        border: 2px solid #00eaff;
+        background: rgba(0, 20, 40, 0.6);
+        max-width: 800px;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 20px #00eaff;
+    }
+
+    /* Buildings futuristic style */
+    .building {
+        fill: url(#neonGradient);
+        cursor: pointer;
+        transition: 0.3s;
+        stroke: #00eaff;
+        stroke-width: 2px;
+        filter: drop-shadow(0 0 6px #00eaff);
+    }
+
+    .building:hover {
+        fill: url(#hoverGradient);
+        filter: drop-shadow(0 0 12px #00eaff);
+        transform: scale(1.03);
+    }
+
+    text {
+        fill: #ffffff;
+        font-size: 16px;
+        pointer-events: none;
+        text-shadow: 0 0 6px #00eaff;
+    }
+
+    .back {
+        display: block;
+        margin-top: 25px;
+        text-decoration: none;
+        color: #00eaff;
+        font-weight: bold;
+        font-size: 18px;
+        text-shadow: 0 0 10px #00eaff;
+    }
+
+    .back:hover {
+        color: #00ffff;
+        text-shadow: 0 0 16px #00ffff;
+    }
+</style>
+</head>
+<body>
+
+<h2>Olinsterg College Campus Map</h2>
+
+<svg viewBox="0 0 800 600">
+
+    <!-- Neon Gradient Definitions -->
+    <defs>
+        <!-- Default neon gradient -->
+        <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#005eff" />
+            <stop offset="100%" stop-color="#00eaff" />
+        </linearGradient>
+
+        <!-- Hover neon gradient -->
+        <linearGradient id="hoverGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00eaff" />
+            <stop offset="100%" stop-color="#00ffff" />
+        </linearGradient>
+    </defs>
+
+    <!-- Main Map Area -->
+    <rect x="50" y="50" width="700" height="500" fill="rgba(0, 40, 70, 0.6)" stroke="#00eaff" stroke-width="3" />
+
+    <!-- Buildings -->
+    <rect class="building" x="80" y="80" width="150" height="100" onclick="alert('Science Building')" />
+    <text x="155" y="135" text-anchor="middle">Science</text>
+
+    <rect class="building" x="280" y="80" width="150" height="100" onclick="alert('Library')" />
+    <text x="355" y="135" text-anchor="middle">Library</text>
+
+    <rect class="building" x="480" y="80" width="150" height="100" onclick="alert('Administration')" />
+    <text x="555" y="135" text-anchor="middle">Admin</text>
+
+    <rect class="building" x="80" y="220" width="150" height="100" onclick="alert('Engineering')" />
+    <text x="155" y="275" text-anchor="middle">Engineering</text>
+
+    <rect class="building" x="280" y="220" width="150" height="100" onclick="alert('Gymnasium')" />
+    <text x="355" y="275" text-anchor="middle">Gym</text>
+
+    <rect class="building" x="480" y="220" width="150" height="100" onclick="alert('Cafeteria')" />
+    <text x="555" y="275" text-anchor="middle">Cafeteria</text>
+
+</svg>
+
+<a class="back" href="user.html">⟵ Back to Dashboard</a>
+
+</body>
+</html>
